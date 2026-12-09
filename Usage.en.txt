@@ -1,0 +1,14 @@
+MvArc User Guide
+
+After launching MvArc, copy some text or press Alt+Q to take a screenshot. Your copied text and screenshots appear as cards hanging from the white line at the top of the screen.
+
+When you copy text, a confirmation appears in the lower-right corner.
+
+Drag a card and it turns into an envelope. Drop it into an input field that accepts the content. To save a screenshot as an image file, drag its card onto the desktop or into a folder.
+
+Right-click a web to hide the cards, view archived cards, or quit MvArc. Open a card's menu to edit, archive, or delete it.
+
+The cards retract to the top of the screen after five seconds of inactivity or when you grab a web and flick it upward. Move the pointer to the top edge of the screen to bring them back. If you hide the cards from the web's right-click menu, drag the hanging spider downward to bring them back.
+
+If there are more cards than fit on the screen, grab a web and drag it left or right to browse them.
+
