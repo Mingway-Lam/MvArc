@@ -1,0 +1,9 @@
+/copy/
+/screenshot/
+/library.xml*
+/.whitearc-copy-check-*/
+/MvArc/
+/UI/*.mp4
+*.exe
+*.exe~*.TMP
+*.zip
