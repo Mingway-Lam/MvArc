@@ -2202,7 +2202,7 @@ internal sealed class ArtworkWindow : IDisposable
     public ArtworkWindow(string assetDirectory)
     {
         card = LoadArtwork(Path.Combine(assetDirectory, "card.png"), Program.Name + ".CardArtwork");
-        threadArtwork = LoadArtwork(Path.Combine(assetDirectory, "蜘蛛丝.png"), Program.Name + ".ThreadArtwork");
+        threadArtwork = LoadArtwork(Path.Combine(assetDirectory, "spider-web.png"), Program.Name + ".ThreadArtwork");
         whiteSpider = LoadSpider(assetDirectory, "spider.png", "SpiderArtwork", hasSilk: true, whiten: true);
         cardSpider = LoadSpider(assetDirectory, "spider-alt.png", "AlternateSpiderArtwork", hasSilk: false, whiten: false);
         recallSpider.Cursor = Cursors.Hand;

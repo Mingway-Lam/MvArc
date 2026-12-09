@@ -19,7 +19,7 @@ $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
   /reference:System.Drawing.dll /reference:System.Windows.Forms.dll `
   /resource:UI/MvArc.ico,MvArc.Logo `
   /resource:UI/card.png,MvArc.CardArtwork `
-  /resource:UI/蜘蛛丝.png,MvArc.ThreadArtwork `
+  /resource:UI/spider-web.png,MvArc.ThreadArtwork `
   /resource:UI/spider.png,MvArc.SpiderArtwork `
   /resource:UI/spider-alt.png,MvArc.AlternateSpiderArtwork MvArc.cs
 ```
