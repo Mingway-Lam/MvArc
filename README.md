@@ -27,3 +27,7 @@ $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 ## Artwork and animation credits
 
 The envelope and logo were generated with AI. The spider icons come from a vector icon library. I designed and hand-drew the rest of the visible interface in Adobe Photoshop. I conceived the animation effects myself without AI assistance.
+
+## Development
+
+MvArc was developed through vibe coding, with AI assistance in writing and refining the code.
